@@ -1,0 +1,4 @@
+- name: Hardening de servidor Linux
+  hosts: linux
+  become: true
+  roles: [hardening]
